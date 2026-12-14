@@ -277,4 +277,6 @@ fn bump(env: &Env, key: &DataKey) {
 }
 
 #[cfg(test)]
+mod proptests;
+#[cfg(test)]
 mod test;
